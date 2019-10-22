@@ -1,6 +1,5 @@
 # Welcome to the DevProjectHD wiki!
 
-Here are the meeting minutes
 
 ## Meeting Minutes
 
