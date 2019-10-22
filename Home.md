@@ -175,7 +175,7 @@ complete the slides by 23/10/2019
 Date/Location: 22-10-2019, TD
 Attendees: [walid[TL], amartya]
 Start Time: [10:33PM]
-End Time: [:PM]
+End Time: [12:30PM]
 
 Meeting Agenda
 Date/Location: 22-Oct-2019 at 10:33 in TD
