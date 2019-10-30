@@ -121,7 +121,7 @@ D1 will be completed by next thursday
 ### 17/10/2019
 
 Date/Location: 17-10-2019, Library
-Attendees: [walid[TL], amartya]
+Attendees: [walid, amartya[TL]]
 Start Time: [4:10PM]
 End Time: [5:45PM]
 
@@ -148,7 +148,7 @@ D1 will be completed by next wednesday
 ### 21/10/2019
 
 Date/Location: 21-09-2019, TD
-Attendees: [walid[TL], amartya]
+Attendees: [walid, amartya[TL]]
 Start Time: [4:10PM]
 End Time: [7:00PM]
 
