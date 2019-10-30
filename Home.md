@@ -133,6 +133,7 @@ the presentation is next wednesday at 2:30pm
 
 Decisions Needed
 D1 who will make which slides
+D2 Changing the working model of the product 
 
 General Items
 have powerpoint installed
